@@ -47,6 +47,11 @@ runs:
       working-directory: ${{ github.workspace }}/quartz
       run: npm ci
 
+    - name: Install plugins
+      shell: bash
+      working-directory: ${{ github.workspace }}/quartz
+      run: npm run install-plugins
+
     - name: Build Quartz
       shell: bash
       working-directory: ${{ github.workspace }}/quartz
